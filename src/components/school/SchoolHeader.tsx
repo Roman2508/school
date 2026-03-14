@@ -1,7 +1,13 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+
+import logo from "../../assets/logo.png";
+import email from "../../assets/email.png";
+import telegram from "../../assets/telegram.png";
+import facebook from "../../assets/facebook.png";
+
+import { Button } from "@/components/ui/button";
 
 const navItems = [
   { label: "Школа", href: "#about" },
@@ -19,23 +25,28 @@ export const SchoolHeader = () => {
       {/* Top banner */}
       <div className="bg-stats-gradient text-center py-2 px-4">
         <p className="text-sm font-medium text-primary-foreground">
-          🎓 Набір на 2025/2026 навчальний рік відкритий!{" "}
-          <span className="font-bold underline underline-offset-2 cursor-pointer">Дізнатись більше</span>
+          {/* 🎓 Набір на 2025/2026 навчальний рік відкритий!{" "}
+          <span className="font-bold underline underline-offset-2 cursor-pointer">
+            Дізнатись більше
+          </span> */}
+
+          Ліщинська гімназія Станишівської сільської ради Житомирського району Житомирської області
         </p>
       </div>
 
       <div className="container flex items-center justify-between h-16 md:h-20">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
-            <span className="text-primary-foreground font-heading font-black text-xl">S</span>
-          </div>
-          <div>
-            <span className="font-heading font-bold text-lg leading-tight block">
+        <a href="#" className="flex items-center gap-0">
+          <img src={logo} alt="logo" className="w-24 h-24" />
+
+          <div className="flex flex-col gap-1">
+            <span className="font-heading font-black text-lg leading-none block">
               Ліщинська гімназія
             </span>
-            <span className="text-xs text-muted-foreground">
-              Станишівської сільської ради
+            <span className="text-sm text-muted-foreground inline-block leading-[1.2]">
+              {/* Станишівської сільської ради */}
+              Станишівської сільської ради <br />
+              {/* Житомирського району Житомирської області */}
             </span>
           </div>
         </a>
@@ -54,12 +65,15 @@ export const SchoolHeader = () => {
         </nav>
 
         {/* Desktop actions */}
-        <div className="hidden lg:flex items-center gap-3">
-          <Button variant="hero-outline" size="default">
-            Демо доступ
+        <div className="hidden lg:flex items-center gap-2">
+          <Button variant="hero" size="default" className="px-3">
+            <img src={email} alt="" className="w-5 h-5" />
           </Button>
-          <Button variant="hero" size="default">
-            Увійти
+          <Button variant="hero" size="default" className="px-3">
+            <img src={facebook} alt="" className="w-5 h-5" />
+          </Button>
+          <Button variant="hero" size="default" className="px-3">
+            <img src={telegram} alt="" className="w-5 h-5" />
           </Button>
         </div>
 
@@ -68,7 +82,11 @@ export const SchoolHeader = () => {
           onClick={() => setMobileOpen(!mobileOpen)}
           className="lg:hidden p-2 rounded-xl hover:bg-accent transition-colors"
         >
-          {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          {mobileOpen ? (
+            <X className="w-6 h-6" />
+          ) : (
+            <Menu className="w-6 h-6" />
+          )}
         </button>
       </div>
 
@@ -93,7 +111,11 @@ export const SchoolHeader = () => {
                 </a>
               ))}
               <div className="flex flex-col gap-2 mt-2 pt-2 border-t border-border">
-                <Button variant="hero-outline" size="default" className="w-full">
+                <Button
+                  variant="hero-outline"
+                  size="default"
+                  className="w-full"
+                >
                   Демо доступ
                 </Button>
                 <Button variant="hero" size="default" className="w-full">

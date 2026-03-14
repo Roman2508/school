@@ -1,7 +1,7 @@
-import { motion } from 'framer-motion'
+import { motion } from "framer-motion";
 
-import { Button } from '@/components/ui/button'
-import heroImage from '@/assets/hero-illustration.png'
+import { Button } from "@/components/ui/button";
+import heroImage from "@/assets/hero-illustration.png";
 
 export const HeroSection = () => {
   return (
@@ -13,24 +13,37 @@ export const HeroSection = () => {
 
       <div className="container relative z-10 pt-4 pb-20">
         {/* <div className="container relative z-10 py-16 md:py-24 lg:pt-20"> */}
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-10 items-center">
           {/* Text */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, ease: 'easeOut' }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
           >
             {/* <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent text-accent-foreground text-sm font-medium mb-6">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse-soft" />
               Ліцензована школа МОН
             </div> */}
 
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-6">
-              Сучасна школа — <span className="text-gradient-primary">найкращий вибір</span> онлайн освіти
+            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-4">
+              {/* Ліщинська Гімназія —{" "}
+              <span className="text-gradient-primary">якісна освіта</span> для
+              вашої дитини */}
+              {/*  */}
+              Сучасна школа —{" "}
+              <span className="text-gradient-primary">найкращий вибір</span> для
+              вашої дитини
+              {/*  */}
+              {/* <span className="text-gradient-primary">
+                Ліщинська гімназія
+              </span>{" "}
+              Станишівської сільської ради Житомирського району Житомирської
+              області */}
             </h1>
 
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-8 max-w-lg">
-              Навчаємо дистанційно та офіційно. Тестовий доступ до платформи 14 днів безкоштовно.
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6 max-w-lg">
+              Сучасний навчальний заклад з багаторічними традиціями та
+              індивідуальним підходом до кожного учня.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -43,15 +56,19 @@ export const HeroSection = () => {
             </div>
 
             {/* Mini stats */}
-            <div className="flex flex-wrap gap-8 mt-10">
+            <div className="flex flex-wrap gap-8 mt-8">
               {[
-                { value: '60 000+', label: 'учнів' },
-                { value: '39', label: 'країн' },
-                { value: '98%', label: 'задоволених' },
+                { value: "60 000+", label: "учнів" },
+                { value: "39", label: "країн" },
+                { value: "98%", label: "задоволених" },
               ].map((stat) => (
                 <div key={stat.label}>
-                  <div className="font-heading text-2xl font-black text-primary">{stat.value}</div>
-                  <div className="text-sm text-muted-foreground">{stat.label}</div>
+                  <div className="font-heading text-2xl font-black text-primary">
+                    {stat.value}
+                  </div>
+                  <div className="text-sm text-muted-foreground">
+                    {stat.label}
+                  </div>
                 </div>
               ))}
             </div>
@@ -61,7 +78,7 @@ export const HeroSection = () => {
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, ease: 'easeOut', delay: 0.2 }}
+            transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
             className="flex justify-center"
           >
             <div className="relative">
@@ -93,5 +110,5 @@ export const HeroSection = () => {
         </p>
       </div>
     </section>
-  )
-}
+  );
+};

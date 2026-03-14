@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { CheckCircle } from "lucide-react";
 
+import schoolPhoto from "../../assets/school-photo.jpg";
+
 const highlights = [
   "Індивідуальний підхід до кожного учня",
   "Міжнародні освітні стандарти",
@@ -22,22 +24,23 @@ export const AboutSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-4">
+            {/* <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-4">
               Про нашу школу
-            </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6 font-heading leading-tight">
+            </span> */}
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-foreground mb-6 font-heading leading-tight">
               Сучасна освіта для{" "}
               <span className="text-gradient-primary">майбутніх лідерів</span>
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed text-base md:text-lg">
               <p>
-                Наша школа — це сучасний освітній простір, де кожна дитина отримує
-                індивідуальний підхід та якісну освіту. Ми поєднуємо найкращі
-                українські освітні традиції з інноваційними міжнародними методиками.
+                Наша школа — це сучасний освітній простір, де кожна дитина
+                отримує індивідуальний підхід та якісну освіту. Ми поєднуємо
+                найкращі українські освітні традиції з інноваційними
+                міжнародними методиками.
               </p>
               <p>
-                Наша місія — виховати покоління свідомих, творчих та впевнених у собі
-                особистостей, здатних змінювати світ на краще.
+                Наша місія — виховати покоління свідомих, творчих та впевнених у
+                собі особистостей, здатних змінювати світ на краще.
               </p>
             </div>
 
@@ -68,7 +71,7 @@ export const AboutSection = () => {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-card-hover">
               <img
-                src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&h=600&fit=crop"
+                src={schoolPhoto}
                 alt="Учні в сучасному класі"
                 className="w-full h-[420px] object-cover"
                 loading="lazy"
@@ -85,21 +88,85 @@ export const AboutSection = () => {
             </div>
 
             {/* Floating accent card */}
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.5 }}
-              className="absolute -bottom-6 -left-6 bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3"
+              className="absolute -top-6 -right-16"
             >
-              <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
-                <span className="text-2xl">🏆</span>
+              <div className="flex flex-col gap-4">
+                <div className="bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
+                    <span className="text-2xl">🏆</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-foreground text-sm">
+                      98% випускників
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      вступають до ВНЗ
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
+                    <span className="text-2xl">🏆</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-foreground text-sm">
+                      98% випускників
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      вступають до ВНЗ
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
+                    <span className="text-2xl">🏆</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-foreground text-sm">
+                      98% випускників
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      вступають до ВНЗ
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
+                    <span className="text-2xl">🏆</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-foreground text-sm">
+                      98% випускників
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      вступають до ВНЗ
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-card border border-border rounded-2xl shadow-card-hover p-4 flex items-center gap-3">
+                  <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
+                    <span className="text-2xl">🏆</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-foreground text-sm">
+                      98% випускників
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      вступають до ВНЗ
+                    </p>
+                  </div>
+                </div>
               </div>
-              <div>
-                <p className="font-bold text-foreground text-sm">98% випускників</p>
-                <p className="text-xs text-muted-foreground">вступають до ВНЗ</p>
-              </div>
-            </motion.div>
+            </motion.div> */}
           </motion.div>
         </div>
       </div>
